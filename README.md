@@ -21,7 +21,7 @@ For voice, open **Settings > B3ast AI** and download the two files there. For fr
 
 ## Update
 
-Open **Settings > General**, press **Check now**, then **Update now**. Your settings stay.
+Open **Settings > About B3ast**, press **Check now**, then **Update now**. In version 0.0.5 this is in **Settings > General**. Your settings stay.
 
 ---
 
